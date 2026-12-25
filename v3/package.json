@@ -1,0 +1,35 @@
+{
+  "name": "parksmart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env api/server.ts",
+    "build": "tsc --noEmit && vite build web",
+    "test": "node --test api/test.ts",
+    "start": "node --env-file-if-exists=.env api/server.ts --serve"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-sans-arabic": "^6.0.0",
+    "@types/leaflet": "^1.9.23",
+    "@zxing/browser": "^0.1.5",
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.545.0",
+    "pg": "^8.16.3",
+    "playwright-core": "^1.66.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  }
+}
